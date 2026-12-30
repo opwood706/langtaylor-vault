@@ -1,14 +1,14 @@
 {
   "main": {
-    "id": "4d2a445b823eaf90",
+    "id": "63c43b1baba7e0eb",
     "type": "split",
     "children": [
       {
-        "id": "86d470a72530687b",
+        "id": "32968d6f68955683",
         "type": "tabs",
         "children": [
           {
-            "id": "6a0b2358c9c45550",
+            "id": "40e0b591c81b1edf",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -23,15 +23,15 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "70893a74aab8a69f",
+    "id": "1ec714dce79630fd",
     "type": "split",
     "children": [
       {
-        "id": "524ddaf02ecf5047",
+        "id": "19e04fa7f1c7b778",
         "type": "tabs",
         "children": [
           {
-            "id": "693a6389e6b3f9da",
+            "id": "5e2ba7b15cb8e426",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -46,7 +46,7 @@
             }
           },
           {
-            "id": "82800c54e9809adf",
+            "id": "84b8de9433a058e0",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -56,14 +56,14 @@
                 "explainSearch": false,
                 "collapseAll": false,
                 "extraContext": false,
-                "sortOrder": "byRelevance"
+                "sortOrder": "alphabetical"
               },
               "icon": "lucide-search",
               "title": "검색"
             }
           },
           {
-            "id": "e0b2a2a745eef1e3",
+            "id": "380e5b8031d81481",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
@@ -82,15 +82,15 @@
     "width": 300
   },
   "right": {
-    "id": "e318ef36a1547319",
+    "id": "3ab85d160b354515",
     "type": "split",
     "children": [
       {
-        "id": "b5b6ea2b8a12fd96",
+        "id": "ec6b60640ebcc51c",
         "type": "tabs",
         "children": [
           {
-            "id": "3d87d9dbdccba75f",
+            "id": "8361e0b538805a71",
             "type": "leaf",
             "state": {
               "type": "backlink",
@@ -108,7 +108,7 @@
             }
           },
           {
-            "id": "cc47c525c3297e62",
+            "id": "92dd6cffc251c390",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
@@ -121,7 +121,7 @@
             }
           },
           {
-            "id": "e4bb41c980d4c3d5",
+            "id": "7895475a58ab597c",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -136,7 +136,7 @@
             }
           },
           {
-            "id": "8eb81e737bcba5c6",
+            "id": "3a6afd6a71b06576",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -150,7 +150,7 @@
             }
           },
           {
-            "id": "97e460fff3158266",
+            "id": "c4d272460b12b9fd",
             "type": "leaf",
             "state": {
               "type": "outline",
@@ -181,6 +181,53 @@
       "bases:새 베이스 생성하기": false
     }
   },
-  "active": "6a0b2358c9c45550",
-  "lastOpenFiles": []
+  "active": "40e0b591c81b1edf",
+  "lastOpenFiles": [
+    "file:C:/Users/hi/Desktop/AI부트캠프/play-store-checklist.md",
+    "file:C:/Users/hi/Downloads/04_정남훈_퍼블.md",
+    "file:C:/Users/hi/Downloads/play-store-checklist.md",
+    "500-Technology/skill/najomdowa-feature.md",
+    "500-Technology/design-pattern/Design Patterns - Elements of Reusable Object Oriented Software - GOF.pdf",
+    "500-Technology/design-pattern/13-abstract-factory.md",
+    "500-Technology/design-pattern/22-adapter.md",
+    "500-Technology/design-pattern/21-proxy.md",
+    "500-Technology/design-pattern/20-memento.md",
+    "500-Technology/design-pattern/19-chain-of-responsibility.md",
+    "500-Technology/design-pattern/18-flyweight.md",
+    "500-Technology/design-pattern/17-state.md",
+    "500-Technology/design-pattern/16-interpreter.md",
+    "500-Technology/design-pattern/15-visitor.md",
+    "500-Technology/design-pattern/14-mediator.md",
+    "500-Technology/design-pattern/12-decorator.md",
+    "500-Technology/design-pattern/11-strategy.md",
+    "500-Technology/design-pattern/10-template-method.md",
+    "500-Technology/design-pattern/09-composite.md",
+    "500-Technology/design-pattern/08-bridge.md",
+    "500-Technology/design-pattern/07-builder.md",
+    "500-Technology/design-pattern/06-command.md",
+    "500-Technology/design-pattern/05-observer.md",
+    "500-Technology/design-pattern/04-facade.md",
+    "500-Technology/design-pattern/02-iterator.md",
+    "500-Technology/design-pattern/03-factory-method.md",
+    "500-Technology/design-pattern/02-factory-method.md",
+    "500-Technology/design-pattern",
+    "500-Technology/backend",
+    "500-Technology/design/메인페이지_와이어프레임2.png",
+    "500-Technology/design/메인페이지_와이어프레임.png",
+    "500-Technology/design/메인페이지_와이어 프레임3.png",
+    "500-Technology/design",
+    "500-Technology/harness/design/메인페이지_와이어프레임2.png",
+    "500-Technology/harness/design/메인페이지_와이어프레임.png",
+    "500-Technology/harness/design/메인페이지_와이어 프레임3.png",
+    "500-Technology/harness/design",
+    "500-Technology/skill",
+    "500-Technology/rfp",
+    "500-Technology/RFP",
+    "500-Technology/harness/frontend/메인페이지_와이어프레임2.png",
+    "500-Technology/harness/frontend/메인페이지_와이어프레임.png",
+    "500-Technology/harness/frontend/메인페이지_와이어 프레임3.png",
+    "500-Technology/harness/frontend",
+    "500-Technology/harness/backend",
+    "harness/frontend/메인페이지_와이어프레임2.png"
+  ]
 }
